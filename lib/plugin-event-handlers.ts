@@ -595,6 +595,17 @@ export async function beforeSpecHandler(
     return;
   }
 
+  const workerIndex = (config as any).workerIndex;
+
+  if (
+    state.state === "uninitialized" &&
+    "workerIndex" in config &&
+    workerIndex != null &&
+    workerIndex > 0
+  ) {
+    await beforeRunHandler(config);
+  }
+
   /**
    * Ideally this would only run when current state is either "before-run" or "after-spec". However,
    * reload-behavior means that this is not necessarily true. Reloading can occur in the following
