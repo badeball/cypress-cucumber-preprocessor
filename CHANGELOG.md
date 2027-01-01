@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v28.0.2
 
 - Add support for the newly introduced `--worker` flag in Cypress, fixes [#1383](https://github.com/badeball/cypress-cucumber-preprocessor/issues/1383).
 
