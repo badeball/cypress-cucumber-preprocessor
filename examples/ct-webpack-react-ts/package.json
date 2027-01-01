@@ -6,7 +6,7 @@
     "react": "latest",
     "react-dom": "latest",
     "react-scripts": "latest",
-    "ts-loader": "latest"
+    "ts-loader": "^9.0.0"
   },
   "browserslist": {
     "production": [

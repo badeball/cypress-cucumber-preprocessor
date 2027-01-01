@@ -3,7 +3,7 @@
     "@badeball/cypress-cucumber-preprocessor": "latest",
     "@cypress/webpack-preprocessor": "latest",
     "cypress": "latest",
-    "ts-loader": "latest",
+    "ts-loader": "^9.0.0",
     "typescript": "^6.0.0",
     "webpack": "latest"
   }
